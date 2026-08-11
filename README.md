@@ -1,4 +1,4 @@
-# BaseStore 2.0 - Harten Supplements
+# BaseStore 2.0
 
 ## Status do projeto
 Concluído (Etapa 5) / Em aprimoramento contínuo ⚙️
